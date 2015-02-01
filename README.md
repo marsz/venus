@@ -10,7 +10,7 @@ Installation
 ```ruby
 group :development do
   ...
-  gem 'venus', '~> 0.8.6'
+  gem 'venus'
   ...
 end
 ```
@@ -30,40 +30,94 @@ end
 Usage
 =====
 
-* rails_panel generator for debugging request in Chrome.
+* For project initial, including general gems installation asking, `.gitignore` attaching, removing useless files....etc.
 
   ```
-  rails generate venus:rails_panel
+  rails generate venus:init
   ```
-  
-* better_errors generator for rendering errors clearly.
+
+* `MySQL` database setup.
 
   ```
-  rails generate venus:better_errors
+  rails generate venus:mysql
   ```
-  
-* Hipchat generator for notification while deploy.
+
+* `PostgreSql` database setup.
 
   ```
-  rails generate venus:hipchat
+  rails generate venus:pg
   ```
-  
-* getsentry.com installation for cloud exceptions storage.
+
+* `RSpec` testing framework
 
   ```
-  rails generate venus:sentry
+  rails generate venus:rspec
   ```
-  
-* `newrelic_rpm` gem.
+
+* `simple_form` and its related gems (including `nested_form`)
 
   ```
-  rails generate venus:newrelic
+  rails generate venus:simple_form
   ```
-  
-* `puma` server
+
+* `kaminari` for pagination
 
   ```
-  rails generate venus:puma
+  rails generate venus:kaminari
+  ```
+
+* `settingslogic` for all YAML configurations.
+
+  ```
+  rails generate venus:settingslogic
+  ```
+
+* `devise` installation or model generation (with scoped views).
+
+  ```
+  rails generate venus:devise
+  ```
+
+* ask and install gems for development, including spring, guard, better_errors...etc.
+
+  ```
+  rails generate venus:dev
+  ```
+    
+* `Amazon Web Service` api keys for official aws-sdk (including SES).
+
+  ```
+  rails generate venus:aws
+  ```
+
+* `Memcached` client with gem 'dalli'.
+
+  ```
+  rails generate venus:dalli
+  ```
+
+* `Redis` client and related gems (redis-objects) for optional.
+
+  ```
+  rails generate venus:redis
+  ```
+
+* `sidekiq` for background job
+
+  ```
+  rails generate venus:sidekiq
+  ```
+
+* `Capistrano` for deloyment.
+
+  ```
+  rails generate venus:capistrano
+  ```
+
+* install & setup gem `whenever`
+
+  ```
+  rails generate venus:whenever
   ```
 
 * `unicorn` for zero downtime deployment
@@ -72,32 +126,7 @@ Usage
   rails generate venus:unicorn
   ```
 
-* `asset_sync` for upload assets files to AWS S3 after precompile
-
-  ```
-  rails generate venus:asset_sync
-  ```
-
-
-* `sidekiq` for background job
-
-  ```
-  rails generate venus:sidekiq
-  ```
-
-* `paper_trail` for model versioning
-
-  ```
-  rails generate venus:versioning
-  ```
-
-* `Twitter Bootstrap` theme and `Unicorn Admin` optional.
-  
-  ```
-  rails generate venus:bootstrap
-  ```
-
-* `Carrierwave` installation and carrierwave-meta, rmagick, fog (for AWS S3) optional and give a sample uploader.
+* `Carrierwave` installation and carrierwave-meta, mini_agick, fog (for AWS S3) optional and give a sample uploader.
   
   ```
   rails generate venus:carrierwave
@@ -109,22 +138,40 @@ Usage
   rails generate venus:jqueryui
   ```
 
-* `Chosen` for jQuery (see demo: http://harvesthq.github.com/chosen/)
+* `chosen` for jQuery (see demo: http://harvesthq.github.com/chosen/)
   
   ```
   rails generate venus:chosen
   ```
 
-* `Amazon Web Service` api keys for official aws-sdk (including SES).
+* `select2` for jQuery (see demo: http://ivaynberg.github.io/select2/)
+  
+  ```
+  rails generate venus:select2
+  ```
+
+* Slack generator for notification while deploy.
 
   ```
-  rails generate venus:aws
+  rails generate venus:slack
+  ```
+  
+* `Twitter Bootstrap` theme and `Unicorn Admin` optional (only for 2.3).
+  
+  ```
+  rails generate venus:bootstrap
   ```
 
-* `Redis` client and related gems (redis-objects) for optional.
+* `asset_sync` for upload assets files to AWS S3 / Rackspace / Google Storage
 
   ```
-  rails generate venus:redis
+  rails generate venus:asset_sync
+  ```
+
+* `paper_trail` for model versioning
+
+  ```
+  rails generate venus:model_versioning
   ```
 
 * `Omniauth` for multiple omniauth (Facebook, Twitter, Github) in model `User`.
@@ -133,60 +180,10 @@ Usage
   rails generate venus:omniauth
   ```
 
-* `Capistrano` for deloyment.
-
-  ```
-  rails generate venus:deploy
-  ```
-
-* `simple_form` and its related gems (including `nested_form`)
-
-  ```
-  rails generate venus:simple_form
-  ```
-
-* Essentail gems (kminari...etc) and setup (removing public/index.html ...etc).
-
-  ```
-  rails generate venus:init
-  ```
-
-* `MySql` database connection
-
-  ```
-  rails generate venus:mysql
-  ```
-
-* `kaminari` for pagination
-
-  ```
-  rails generate venus:paginate
-  ```
-
-* `settingslogic` for all YAML configurations.
-
-  ```
-  rails generate venus:settingslogic
-  ```
-
-* `devise` for user login, default generate model `User`
-
-  ```
-  rails generate venus:devise
-  ```
-
-* `RSpec` testing framework
-
-  ```
-  rails generate venus:rspec
-  ```
-
 TODO
 ====
 
-* MongoDB configuration.
-* RailsAdmin or ActiveAdmin.
-* Amazon Elastic Cache & cells.
+see <a href="https://github.com/marsz/venus/blob/master/TODO.md"> TODO page </a>
 
 Contribution
 ============

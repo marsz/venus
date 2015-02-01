@@ -1,0 +1,20 @@
+- devise generator
+  - asking email setup
+  - asking requests spec example
+  - asking background mailer if has sidekiq
+- sidekiq
+  - sidekiq web monitoring authenticate with devise in routes.rb
+- cells
+- mongo db
+- bootstrap 3 & smart admin
+- zurb-foundation support
+- font-awesome-rails support
+- rails-erd for development
+- ransack support
+- firendly_id support
+- aasm support
+- rack-mini-profiler for development
+- country_select support for simple_form
+- rails 4 secret key setup
+- postgresql add migration to enable hstore & gis extension
+- mail default url options

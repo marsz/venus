@@ -7,28 +7,8 @@ module Venus
         "Devise"
       end
 
-      def asks
-        @views = ask?("Generate views?", false)
-        @model_name = ask?("model class?", 'User')
-      end
-
-      def gemfile
-        unless has_gem?('devise')
-          @version = ask?('devise version?', '2.2.3')
-          add_gem('devise', "~> #{@version}")
-          bundle_install
-        end
-      end
-
-      def generates
-        generate 'devise:install'
-        generate "devise #{@model_name}"
-      end
-
-      def views
-        if @views
-          generate 'devise:views -e erb'
-        end
+      def go
+        Venus::Devise.new.generate!
       end
 
     end
